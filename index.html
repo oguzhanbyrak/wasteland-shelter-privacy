@@ -97,7 +97,7 @@
   <div class="wrap">
     <div class="brand">Wasteland Shelter</div>
     <h1>Privacy Policy</h1>
-    <p class="date">Effective date: 27 October 2026</p>
+    <p class="date">Effective date: 31 December 2026</p>
     <nav class="lang">
       <a href="#en">English</a>
       <a href="#tr">Türkçe</a>
@@ -116,17 +116,28 @@
   <div class="summary">
     <ul>
       <li>The App does <strong>not</strong> require an account, sign-up, name, email address or phone number.</li>
-      <li><strong>We do not collect, store or sell any personal information on our own servers.</strong> Your game progress is saved only on your device.</li>
+      <li>Your game progress is saved on your device. <strong>Only if you choose to link two devices</strong> is it also stored on our server, so that both can play the same shelter (section 3). We never sell personal information.</li>
       <li>The App uses <strong>Google AdMob</strong> to show optional rewarded video ads and <strong>RevenueCat</strong> together with <strong>Google Play Billing / Apple App Store</strong> to process optional in-app purchases. These third-party services may collect some device data as described below.</li>
     </ul>
   </div>
 
   <h2>2. Information stored on your device</h2>
-  <p>Your game progress (settlers, rooms, resources, gems, settings and purchase records) is saved locally on your device. It is not sent to us. If you uninstall the App or clear its data, this information is permanently deleted and cannot be recovered by us.</p>
+  <p>Your game progress (settlers, rooms, resources, gems, settings and purchase records) is saved locally on your device. Unless you link two devices, it is not sent to us, and if you uninstall the App or clear its data it is permanently deleted and cannot be recovered by us.</p>
 
-  <h2>3. Information collected by third-party services</h2>
+  <h2 id="link">3. Linking two devices (optional, from version 1.1.0)</h2>
+  <p>If you link two devices under Settings › Link my devices, the following is stored on our server:</p>
+  <ul>
+    <li>the state of your game, including the shelter name you chose, and backups of a shelter that was replaced,</li>
+    <li>the transaction IDs of purchases that were already credited, so that nothing is credited twice,</li>
+    <li>a random key for each device, whether it runs Android or iOS and when it was linked, and a random purchase ID shared by the linked devices.</li>
+  </ul>
+  <p>We do not ask for a name, email address or account. To prevent abuse and the guessing of codes, a scrambled (hashed) form of your IP address is kept for up to two days. The server is run for us by our hosting provider Supabase, which processes your IP address when your device connects and may keep it in short-term technical logs.</p>
+  <p>Backups are deleted about 30 days after they were made, and a shelter that has not been used for 24 months is deleted. You can delete everything at once under Settings › Link my devices › Delete my cloud save. Uninstalling the App alone does not delete the copy on the server.</p>
+  <p class="links">Supabase's privacy policy: <a href="https://supabase.com/privacy">supabase.com/privacy</a></p>
 
-  <h3>3.1 Advertising – Google AdMob</h3>
+  <h2>4. Information collected by third-party services</h2>
+
+  <h3>4.1 Advertising – Google AdMob</h3>
   <p>The App shows rewarded video ads only when you choose to watch one. Google AdMob may collect and process:</p>
   <ul>
     <li>the device advertising ID (Android Advertising ID / Apple IDFA, if you allow tracking),</li>
@@ -143,7 +154,7 @@
   <p class="links">Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a><br>
   How Google uses data from partner apps: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
 
-  <h3>3.2 In-app purchases – RevenueCat, Google Play and Apple App Store</h3>
+  <h3>4.2 In-app purchases – RevenueCat, Google Play and Apple App Store</h3>
   <p>Purchases are optional and are processed by Google Play or the Apple App Store. We never see or receive your payment card details. To verify purchases and deliver the items you bought, RevenueCat processes:</p>
   <ul>
     <li>a randomly generated anonymous user ID (not linked to your name or email),</li>
@@ -154,41 +165,41 @@
   Google Play's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a><br>
   Apple's privacy policy: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></p>
 
-  <h3>3.3 App updates – Expo</h3>
+  <h3>4.3 App updates – Expo</h3>
   <p>The App may download content updates from Expo's update service. To deliver updates, standard technical information such as IP address, platform and app version is sent with the request.</p>
   <p class="links">Expo's privacy policy: <a href="https://expo.dev/privacy">expo.dev/privacy</a></p>
 
-  <h2>4. Notifications</h2>
+  <h2>5. Notifications</h2>
   <p>If you allow notifications, the App schedules <strong>local</strong> reminders on your device (for example, when an expedition returns). No notification data or push token is sent to us.</p>
 
-  <h2>5. Permissions</h2>
-  <p>The App does not access your contacts, photos, camera, microphone or precise location. Network access is used for ads, purchases and updates. The advertising ID permission is used only by the advertising service described above.</p>
+  <h2>6. Permissions</h2>
+  <p>The App does not access your contacts, photos, camera, microphone or precise location. Network access is used for ads, purchases, updates and, if you use it, linking devices. The advertising ID permission is used only by the advertising service described above.</p>
 
-  <h2>6. Data sharing and sale</h2>
-  <p>We do not sell your personal information. We do not share any data ourselves. The third-party services listed above process data under their own privacy policies.</p>
+  <h2>7. Data sharing and sale</h2>
+  <p>We do not sell your personal information. Data of linked devices is stored with our hosting provider Supabase, which processes it on our behalf; we share it with nobody else. The third-party services listed above process data under their own privacy policies.</p>
 
-  <h2>7. Data retention and deletion</h2>
-  <p>Game data stays on your device until you uninstall the App or clear its data. Data held by third-party services is retained according to their own policies. You can contact them directly, or contact us and we will help you with your request.</p>
+  <h2>8. Data retention and deletion</h2>
+  <p>Game data stays on your device until you uninstall the App or clear its data. The copy of linked devices is kept and deleted as described in section 3. Data held by third-party services is retained according to their own policies. You can contact them directly, or contact us and we will help you with your request.</p>
 
-  <h2>8. Security</h2>
-  <p>Game data is stored in the App's private storage on your device. Third-party services transmit data over encrypted connections (HTTPS).</p>
+  <h2>9. Security</h2>
+  <p>Game data is stored in the App's private storage on your device. Data of linked devices and data of third-party services is transmitted over encrypted connections (HTTPS).</p>
 
-  <h2>9. Children's privacy</h2>
+  <h2>10. Children's privacy</h2>
   <p>The App is not directed at children under 13 years of age, and we do not knowingly collect personal information from children. If you believe a child has provided personal information through the App, please contact us so we can help remove it.</p>
 
-  <h2>10. Your rights</h2>
-  <p>Depending on where you live (for example, under the GDPR or KVKK), you may have the right to access, correct, delete or object to the processing of your personal data, and to withdraw consent at any time. Because we do not hold personal data ourselves, most requests are handled through the third-party services above or through your device settings. We are happy to help.</p>
+  <h2>11. Your rights</h2>
+  <p>Depending on where you live (for example, under the GDPR or KVKK), you may have the right to access, correct, delete or object to the processing of your personal data, and to withdraw consent at any time. If you linked devices, you can delete the data on our server yourself in the App. Other requests are mostly handled through the third-party services above or through your device settings. We are happy to help.</p>
 
-  <h2>11. Changes to this policy</h2>
+  <h2>12. Changes to this policy</h2>
   <p>We may update this Privacy Policy from time to time. Changes are published on this page with a new effective date.</p>
 
-  <h2>12. Contact</h2>
+  <h2>13. Contact</h2>
   <p class="contact">If you have any questions about this Privacy Policy, contact us at: <strong><a href="mailto:oguzhan.byrk@gmail.com">oguzhan.byrk@gmail.com</a></strong></p>
 </section>
 
 <section class="policy" id="tr" lang="tr">
   <h1>Gizlilik Politikası</h1>
-  <p class="date">Yürürlük tarihi: 27 Ekim 2026</p>
+  <p class="date">Yürürlük tarihi: 31 Aralık 2026</p>
 
   <p>Bu Gizlilik Politikası, <strong>Wasteland Shelter</strong> mobil oyununun (paket adı <code>com.pars.wastelandshelter</code>, "Uygulama") bilgileri nasıl işlediğini açıklar. Uygulama, Wasteland Shelter geliştiricisi ("biz") tarafından geliştirilip yayınlanmaktadır.</p>
 
@@ -196,17 +207,28 @@
   <div class="summary">
     <ul>
       <li>Uygulama <strong>hesap, kayıt, ad, e-posta veya telefon numarası istemez.</strong></li>
-      <li><strong>Kendi sunucularımızda hiçbir kişisel veri toplamıyor, saklamıyor ve satmıyoruz.</strong> Oyun ilerlemeniz yalnızca cihazınızda kaydedilir.</li>
+      <li>Oyun ilerlemeniz cihazınızda kaydedilir. <strong>Yalnızca iki cihazınızı bağlamayı seçerseniz</strong>, ikisinden de aynı sığınağı oynayabilmeniz için sunucumuzda da saklanır (3. bölüm). Kişisel verileri asla satmayız.</li>
       <li>Uygulama, isteğe bağlı ödüllü video reklamlar için <strong>Google AdMob</strong>'u, isteğe bağlı uygulama içi satın alımlar için <strong>RevenueCat</strong> ile birlikte <strong>Google Play Faturalandırma / Apple App Store</strong>'u kullanır. Bu üçüncü taraf hizmetler, aşağıda açıklanan bazı cihaz verilerini toplayabilir.</li>
     </ul>
   </div>
 
   <h2>2. Cihazınızda saklanan bilgiler</h2>
-  <p>Oyun ilerlemeniz (sığınmacılar, odalar, kaynaklar, elmaslar, ayarlar ve satın alma kayıtları) cihazınızda yerel olarak saklanır ve bize gönderilmez. Uygulamayı silerseniz veya verilerini temizlerseniz bu bilgiler kalıcı olarak silinir ve tarafımızca geri getirilemez.</p>
+  <p>Oyun ilerlemeniz (sığınmacılar, odalar, kaynaklar, elmaslar, ayarlar ve satın alma kayıtları) cihazınızda yerel olarak saklanır. İki cihaz bağlamadığınız sürece bize gönderilmez; Uygulamayı silerseniz veya verilerini temizlerseniz kalıcı olarak silinir ve tarafımızca geri getirilemez.</p>
 
-  <h2>3. Üçüncü taraf hizmetlerin topladığı bilgiler</h2>
+  <h2 id="bagla">3. İki cihazı bağlama (isteğe bağlı, 1.1.0 sürümünden itibaren)</h2>
+  <p>Ayarlar › Cihazlarımı bağla bölümünden iki cihaz bağlarsanız sunucumuzda şunlar saklanır:</p>
+  <ul>
+    <li>verdiğiniz sığınak adı dahil oyununuzun durumu ve yerine başkası geçen sığınağın yedekleri,</li>
+    <li>iki kez verilmemesi için, hesabınıza geçmiş satın alımların işlem kimlikleri,</li>
+    <li>her cihaz için rastgele bir anahtar, cihazın Android mi iOS mu olduğu ve bağlanma zamanı ile bağlı cihazların ortak kullandığı rastgele bir satın alma kimliği.</li>
+  </ul>
+  <p>Ad, e-posta adresi veya hesap istemeyiz. Kötüye kullanımı ve kod tahminini önlemek için IP adresinizin karıştırılmış (hash) hâli en fazla iki gün tutulur. Sunucuyu bizim adımıza barındırma sağlayıcımız Supabase işletir; cihazınız bağlandığında IP adresinizi işler ve kısa süreli teknik kayıtlarda tutabilir.</p>
+  <p>Yedekler oluşturulduktan yaklaşık 30 gün sonra, 24 ay boyunca kullanılmayan sığınaklar ise bu sürenin sonunda silinir. Hepsini Ayarlar › Cihazlarımı bağla › Bulut kaydımı sil ile hemen silebilirsiniz. Yalnızca Uygulamayı kaldırmak sunucudaki kopyayı silmez.</p>
+  <p class="links">Supabase gizlilik politikası: <a href="https://supabase.com/privacy">supabase.com/privacy</a></p>
 
-  <h3>3.1 Reklam – Google AdMob</h3>
+  <h2>4. Üçüncü taraf hizmetlerin topladığı bilgiler</h2>
+
+  <h3>4.1 Reklam – Google AdMob</h3>
   <p>Uygulama, ödüllü video reklamları yalnızca siz izlemeyi seçtiğinizde gösterir. Google AdMob şu verileri toplayıp işleyebilir:</p>
   <ul>
     <li>cihaz reklam kimliği (Android Reklam Kimliği / izin verirseniz Apple IDFA),</li>
@@ -223,7 +245,7 @@
   <p class="links">Google gizlilik politikası: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a><br>
   Google'ın iş ortağı uygulamalardan gelen verileri nasıl kullandığı: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
 
-  <h3>3.2 Uygulama içi satın alımlar – RevenueCat, Google Play ve Apple App Store</h3>
+  <h3>4.2 Uygulama içi satın alımlar – RevenueCat, Google Play ve Apple App Store</h3>
   <p>Satın alımlar isteğe bağlıdır ve Google Play veya Apple App Store tarafından işlenir. Kart bilgilerinizi hiçbir zaman görmeyiz ve almayız. Satın alımları doğrulamak ve aldığınız ürünleri teslim etmek için RevenueCat şunları işler:</p>
   <ul>
     <li>rastgele oluşturulmuş anonim bir kullanıcı kimliği (adınız veya e-postanızla ilişkili değildir),</li>
@@ -234,35 +256,35 @@
   Google Play gizlilik politikası: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a><br>
   Apple gizlilik politikası: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></p>
 
-  <h3>3.3 Uygulama güncellemeleri – Expo</h3>
+  <h3>4.3 Uygulama güncellemeleri – Expo</h3>
   <p>Uygulama, içerik güncellemelerini Expo'nun güncelleme hizmetinden indirebilir. Güncellemeyi sunmak için istekle birlikte IP adresi, platform ve uygulama sürümü gibi standart teknik bilgiler gönderilir.</p>
   <p class="links">Expo gizlilik politikası: <a href="https://expo.dev/privacy">expo.dev/privacy</a></p>
 
-  <h2>4. Bildirimler</h2>
+  <h2>5. Bildirimler</h2>
   <p>Bildirimlere izin verirseniz Uygulama cihazınızda <strong>yerel</strong> hatırlatmalar planlar (ör. bir sefer döndüğünde). Bize hiçbir bildirim verisi veya anlık bildirim jetonu gönderilmez.</p>
 
-  <h2>5. İzinler</h2>
-  <p>Uygulama kişilerinize, fotoğraflarınıza, kameranıza, mikrofonunuza veya hassas konumunuza erişmez. İnternet erişimi reklamlar, satın alımlar ve güncellemeler için kullanılır. Reklam kimliği izni yalnızca yukarıda açıklanan reklam hizmeti tarafından kullanılır.</p>
+  <h2>6. İzinler</h2>
+  <p>Uygulama kişilerinize, fotoğraflarınıza, kameranıza, mikrofonunuza veya hassas konumunuza erişmez. İnternet erişimi reklamlar, satın alımlar, güncellemeler ve kullanırsanız cihaz bağlama için kullanılır. Reklam kimliği izni yalnızca yukarıda açıklanan reklam hizmeti tarafından kullanılır.</p>
 
-  <h2>6. Veri paylaşımı ve satışı</h2>
-  <p>Kişisel verilerinizi satmıyoruz ve kendimiz hiçbir veri paylaşmıyoruz. Yukarıda listelenen üçüncü taraf hizmetler verileri kendi gizlilik politikalarına göre işler.</p>
+  <h2>7. Veri paylaşımı ve satışı</h2>
+  <p>Kişisel verilerinizi satmıyoruz. Bağlı cihazların verileri, bizim adımıza işleyen barındırma sağlayıcımız Supabase'de saklanır; başka kimseyle paylaşmayız. Yukarıda listelenen üçüncü taraf hizmetler verileri kendi gizlilik politikalarına göre işler.</p>
 
-  <h2>7. Veri saklama ve silme</h2>
-  <p>Oyun verileri, Uygulamayı silene veya verilerini temizleyene kadar cihazınızda kalır. Üçüncü taraf hizmetlerin tuttuğu veriler kendi politikalarına göre saklanır. Bu hizmetlerle doğrudan iletişime geçebilir ya da bize yazabilirsiniz; talebinizde yardımcı oluruz.</p>
+  <h2>8. Veri saklama ve silme</h2>
+  <p>Oyun verileri, Uygulamayı silene veya verilerini temizleyene kadar cihazınızda kalır. Bağlı cihazların sunucudaki kopyası 3. bölümde açıklandığı gibi saklanır ve silinir. Üçüncü taraf hizmetlerin tuttuğu veriler kendi politikalarına göre saklanır. Bu hizmetlerle doğrudan iletişime geçebilir ya da bize yazabilirsiniz; talebinizde yardımcı oluruz.</p>
 
-  <h2>8. Güvenlik</h2>
-  <p>Oyun verileri cihazınızda Uygulamanın özel depolama alanında saklanır. Üçüncü taraf hizmetler verileri şifreli bağlantılar (HTTPS) üzerinden iletir.</p>
+  <h2>9. Güvenlik</h2>
+  <p>Oyun verileri cihazınızda Uygulamanın özel depolama alanında saklanır. Bağlı cihazların ve üçüncü taraf hizmetlerin verileri şifreli bağlantılar (HTTPS) üzerinden iletilir.</p>
 
-  <h2>9. Çocukların gizliliği</h2>
+  <h2>10. Çocukların gizliliği</h2>
   <p>Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve çocuklardan bilerek kişisel veri toplamayız. Bir çocuğun Uygulama aracılığıyla kişisel veri paylaştığını düşünüyorsanız bize ulaşın; kaldırılmasına yardımcı olalım.</p>
 
-  <h2>10. Haklarınız</h2>
-  <p>Bulunduğunuz yere bağlı olarak (ör. KVKK veya GDPR kapsamında) kişisel verilerinize erişme, düzeltme, silme, işlenmesine itiraz etme ve onayınızı istediğiniz zaman geri çekme haklarına sahip olabilirsiniz. Kendimiz kişisel veri tutmadığımız için taleplerin çoğu yukarıdaki üçüncü taraf hizmetler veya cihaz ayarlarınız üzerinden karşılanır. Yardımcı olmaktan memnuniyet duyarız.</p>
+  <h2>11. Haklarınız</h2>
+  <p>Bulunduğunuz yere bağlı olarak (ör. KVKK veya GDPR kapsamında) kişisel verilerinize erişme, düzeltme, silme, işlenmesine itiraz etme ve onayınızı istediğiniz zaman geri çekme haklarına sahip olabilirsiniz. Cihaz bağladıysanız sunucumuzdaki verileri Uygulama içinden kendiniz silebilirsiniz. Diğer taleplerin çoğu yukarıdaki üçüncü taraf hizmetler veya cihaz ayarlarınız üzerinden karşılanır. Yardımcı olmaktan memnuniyet duyarız.</p>
 
-  <h2>11. Politikadaki değişiklikler</h2>
+  <h2>12. Politikadaki değişiklikler</h2>
   <p>Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Değişiklikler, yeni yürürlük tarihiyle bu sayfada yayınlanır.</p>
 
-  <h2>12. İletişim</h2>
+  <h2>13. İletişim</h2>
   <p class="contact">Bu Gizlilik Politikası hakkındaki sorularınız için: <strong><a href="mailto:oguzhan.byrk@gmail.com">oguzhan.byrk@gmail.com</a></strong></p>
 </section>
 
@@ -279,26 +301,27 @@
     <li>Cihaz ve uygulama bilgileri (model, işletim sistemi, dil, uygulama sürümü) ve reklam etkileşimleri</li>
     <li>Satın alım yaparsanız: rastgele oluşturulmuş anonim kullanıcı kimliği ve işlem kaydı (ürün, tarih, mağaza işlem kimliği)</li>
   </ul>
-  <p>Oyun ilerlemeniz yalnızca cihazınızda saklanır ve bize gönderilmez.</p>
+  <p>İki cihaz bağlarsanız ayrıca: sığınak adı dahil oyun kaydınız ve yedekleri, hesabınıza geçmiş satın alımların işlem kimlikleri, rastgele cihaz anahtarları, cihazın işletim sistemi ve IP adresinizin karıştırılmış (hash) hâli. Cihaz bağlamazsanız oyun ilerlemeniz yalnızca cihazınızda saklanır ve bize gönderilmez.</p>
   <p>Adınız, e-posta adresiniz, telefon numaranız, rehberiniz, fotoğraflarınız veya hassas konumunuz istenmez. Özel nitelikli kişisel veri işlenmez.</p>
   <h3>2. İşleme amaçları</h3>
   <ul>
     <li>Oyunu sunmak ve güncellemeleri iletmek</li>
     <li>Satın alınan ürünleri teslim etmek ve geri yüklemek</li>
+    <li>İsterseniz aynı sığınağı iki cihazda oynatmak</li>
     <li>İsteğe bağlı ödüllü reklamları göstermek, ölçmek ve dolandırıcılığı önlemek</li>
   </ul>
   <h3>3. Hukuki sebepler (KVKK m.5)</h3>
   <ul>
-    <li>Oyunun sunulması ve satın alımların teslimi: sözleşmenin kurulması veya ifası (m.5/2-c).</li>
+    <li>Oyunun sunulması, istediğiniz cihaz bağlama hizmeti ve satın alımların teslimi: sözleşmenin kurulması veya ifası (m.5/2-c).</li>
     <li>Güvenlik, hile ve dolandırıcılığın önlenmesi, hataların giderilmesi: meşru menfaat (m.5/2-f).</li>
     <li>Kişiselleştirilmiş reklam ve iOS'ta reklam kimliğinin kullanımı: açık rıza (m.5/1). Rızanızı oyundaki gizlilik ayarlarından veya cihaz ayarlarınızdan istediğiniz zaman geri alabilirsiniz.</li>
   </ul>
   <h3>4. Aktarım ve yurt dışına aktarım (KVKK m.8 ve m.9)</h3>
-  <p>Verileriniz yalnızca yukarıdaki amaçlarla ve hizmet sağlayıcı sıfatıyla Google (AdMob, Google Play), Apple (App Store), RevenueCat ve Expo ile paylaşılır. Bu sağlayıcıların sunucuları Türkiye dışında (ağırlıkla ABD ve Avrupa Birliği) bulunduğundan veriler yurt dışına aktarılır. Aktarım, KVKK m.9'da öngörülen güvencelere ve gerektiğinde açık rızanıza dayanır. Kişisel verilerinizi satmıyoruz.</p>
+  <p>Verileriniz yalnızca yukarıdaki amaçlarla ve hizmet sağlayıcı sıfatıyla Google (AdMob, Google Play), Apple (App Store), RevenueCat, Expo ve cihaz bağlarsanız Supabase (barındırma) ile paylaşılır. Bu sağlayıcıların sunucuları Türkiye dışında (ağırlıkla ABD ve Avrupa Birliği) bulunduğundan veriler yurt dışına aktarılır. Aktarım, KVKK m.9'da öngörülen güvencelere ve gerektiğinde açık rızanıza dayanır. Kişisel verilerinizi satmıyoruz.</p>
   <h3>5. Toplama yöntemi</h3>
   <p>Veriler, oyunu kullandığınızda uygulama ve içindeki üçüncü taraf yazılım kitleri (SDK) aracılığıyla otomatik yollarla, elektronik ortamda toplanır.</p>
   <h3>6. Saklama süresi</h3>
-  <p>Oyun verileri cihazınızda kalır ve uygulamayı sildiğinizde kalıcı olarak silinir. Üçüncü taraf hizmetlerin tuttuğu veriler kendi gizlilik politikalarına göre saklanır.</p>
+  <p>Oyun verileri cihazınızda kalır ve uygulamayı sildiğinizde cihazınızdan kalıcı olarak silinir. Cihaz bağlarsanız sunucudaki kayıt siz silene kadar veya 24 ay kullanılmadığında, yedekler yaklaşık 30 gün, karıştırılmış IP adresi en fazla iki gün sonra silinir. Üçüncü taraf hizmetlerin tuttuğu veriler kendi gizlilik politikalarına göre saklanır.</p>
   <h3>7. KVKK m.11 kapsamındaki haklarınız</h3>
   <p>Veri sorumlusuna başvurarak kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme; işlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme; yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme; eksik veya yanlış işlenmişse düzeltilmesini, KVKK m.7 şartlarıyla silinmesini veya yok edilmesini ve bu işlemlerin aktarılan üçüncü kişilere bildirilmesini isteme; münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhinize bir sonucun ortaya çıkmasına itiraz etme ve kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme haklarına sahipsiniz.</p>
   <h3>8. Başvuru</h3>
